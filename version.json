@@ -1,10 +1,11 @@
 
 
 
+
 {
-  "version": "1.1.8",
-  "release_notes": "SHARKSA V1.1.8: Registro de ventas, distribución de pagos, reportes de ventas en Excel y PDF, comprobantes de venta y entrega, mejoras en clientes y formato de fechas DD/MM/AAAA.",
-  "download_url": "https://github.com/SIA2209/SHARKSA-Updates/releases/download/v1.1.8/SHARKSA_Setup_1.1.8.exe",
-  "sha256": "19383759C05143044F970362A463637B430E64F206EBAB111736BC3AD42E9DB2"
+  "version": "1.1.9",
+  "release_notes": "SHARKSA V1.1.9: Registro de ventas con fechas históricas, bloqueo de fechas futuras, ventas multibodega, reconocimiento dinámico de bodegas físicas activas y filtros automáticos en reportes de ventas.",
+  "download_url": "https://github.com/SIA2209/SHARKSA-Updates/releases/download/v1.1.9/SHARKSA_Setup_1.1.9.exe",
+  "sha256": "609BCBA5EB7A80D656C01FFF31493FD44F1CD3B89D86692426224AB9AEC692A7"
 }
 
