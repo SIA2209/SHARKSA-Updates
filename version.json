@@ -1,11 +1,10 @@
 
 
 
-
 {
-  "version": "1.1.9",
-  "release_notes": "SHARKSA V1.1.9: Registro de ventas con fechas históricas, bloqueo de fechas futuras, ventas multibodega, reconocimiento dinámico de bodegas físicas activas y filtros automáticos en reportes de ventas.",
-  "download_url": "https://github.com/SIA2209/SHARKSA-Updates/releases/download/v1.1.9/SHARKSA_Setup_1.1.9.exe",
-  "sha256": "609BCBA5EB7A80D656C01FFF31493FD44F1CD3B89D86692426224AB9AEC692A7"
+  "version": "1.2.0",
+  "release_notes": "SHARKSA V1.2.0: Registro de compras e ingresos, costos de adquisicion en USD y GTQ, cuentas por cobrar, registro de abonos, comprobantes de pago, consulta de cartera por fecha de corte, mejoras en reportes de ventas y cobros, seguridad e integridad transaccional.",
+  "download_url": "https://github.com/SIA2209/SHARKSA-Updates/releases/download/v1.2.0/SHARKSA_Setup_1.2.0.exe",
+  "sha256": "b9ab0c7fd703ab8073f85aa11fb19969baac65e536623d481b942b6278227041"
 }
 
