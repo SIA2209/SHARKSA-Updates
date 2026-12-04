@@ -1,10 +1,9 @@
 
 
-
 {
-  "version": "1.2.1",
-  "release_notes": "SHARKSA V1.2.1: Gestión de traslados entre bodegas físicas, comprobantes PDF, mejoras de seguridad e integridad de inventario, nueva pantalla de inicio de sesión e identidad tecnológica de SIA Consulting.",
-  "download_url": "https://github.com/SIA2209/SHARKSA-Updates/releases/download/v1.2.1/SHARKSA_Setup_1.2.1.exe",
-  "sha256": "9278942f0b1a285e1d2903bd32b8fd1b68b1a5541d977b34aab68e545b65a80e"
+  "version": "1.2.2",
+  "release_notes": "SHARKSA V1.2.2: Habilitación del registro de nuevos productos, generación automática de códigos por categoría, registro de existencias iniciales en bodegas físicas y mejoras de seguridad, integridad y recuperación de operaciones.",
+  "download_url": "https://github.com/SIA2209/SHARKSA-Updates/releases/download/v1.2.2/SHARKSA_Setup_1.2.2.exe",
+  "sha256": "d02ee5e1cc695aea4907f245c3b927d5871fc2585fb85430dd0d662b83c863ab"
 }
 
