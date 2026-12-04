@@ -2,9 +2,9 @@
 
 
 {
-  "version": "1.2.0",
-  "release_notes": "SHARKSA V1.2.0: Registro de compras e ingresos, costos de adquisicion en USD y GTQ, cuentas por cobrar, registro de abonos, comprobantes de pago, consulta de cartera por fecha de corte, mejoras en reportes de ventas y cobros, seguridad e integridad transaccional.",
-  "download_url": "https://github.com/SIA2209/SHARKSA-Updates/releases/download/v1.2.0/SHARKSA_Setup_1.2.0.exe",
-  "sha256": "b9ab0c7fd703ab8073f85aa11fb19969baac65e536623d481b942b6278227041"
+  "version": "1.2.1",
+  "release_notes": "SHARKSA V1.2.1: Gestión de traslados entre bodegas físicas, comprobantes PDF, mejoras de seguridad e integridad de inventario, nueva pantalla de inicio de sesión e identidad tecnológica de SIA Consulting.",
+  "download_url": "https://github.com/SIA2209/SHARKSA-Updates/releases/download/v1.2.1/SHARKSA_Setup_1.2.1.exe",
+  "sha256": "9278942f0b1a285e1d2903bd32b8fd1b68b1a5541d977b34aab68e545b65a80e"
 }
 
