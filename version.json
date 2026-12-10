@@ -1,9 +1,6 @@
-
-
 {
-  "version": "1.2.2",
-  "release_notes": "SHARKSA V1.2.2: Habilitación del registro de nuevos productos, generación automática de códigos por categoría, registro de existencias iniciales en bodegas físicas y mejoras de seguridad, integridad y recuperación de operaciones.",
-  "download_url": "https://github.com/SIA2209/SHARKSA-Updates/releases/download/v1.2.2/SHARKSA_Setup_1.2.2.exe",
-  "sha256": "d02ee5e1cc695aea4907f245c3b927d5871fc2585fb85430dd0d662b83c863ab"
+  "version": "1.2.3",
+  "release_notes": "SHARKSA V1.2.3: Nuevo modulo de devoluciones y cambios, gestion de productos en revision, inventario bloqueado, reportes de ventas netas, nueva portada, mejoras visuales y optimizacion de la navegacion.",
+  "download_url": "https://github.com/SIA2209/SHARKSA-Updates/releases/download/v1.2.3/SHARKSA_Setup_1.2.3.exe",
+  "sha256": "2112705C491180CCFC3CD04581C5A3A47863C5CF80B990FBC3252E17577922E2"
 }
-
