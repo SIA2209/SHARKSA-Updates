@@ -1,6 +1,6 @@
 {
-  "version": "1.2.4",
-  "release_notes": "SHARKSA V1.2.4: Nuevo registro de abonos por producto, consulta de detalle de documentos en cuentas por cobrar, mejoras en comprobantes y estados de cuenta, exportaciones a Excel y PDF, estandarizacion visual y mejoras de estabilidad y seguridad del sistema de actualizaciones.",
-  "download_url": "https://github.com/SIA2209/SHARKSA-Updates/releases/download/v1.2.4/SHARKSA_Setup_1.2.4.exe",
-  "sha256": "73B3CC7AC1F6C36BF9C852D806E77DC73CF5F0C1CEE609EF1F7FE26401CF74D1"
+  "version": "1.2.5",
+  "release_notes": "SHARKSA V1.2.5: Costeo y valoracion de inventario FIFO, asignacion de costos iniciales, historial de costos, exportaciones Excel y PDF, registro de productos con costo inicial y estandarizacion visual de maestros.",
+  "download_url": "https://github.com/SIA2209/SHARKSA-Updates/releases/download/v1.2.5/SHARKSA_Setup_1.2.5.exe",
+  "sha256": "A95A5150DA3B565D8BA718D7AC2E58CF339518A52121EBA6988C2076C189002F"
 }
